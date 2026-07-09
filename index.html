@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starway Payment</title>
+    <style>
+        /* The glittering shine effect */
+        @keyframes shine {
+            0% { left: -100%; }
+            20% { left: 100%; }
+            100% { left: 100%; }
+        }
+        
+        .animated-btn {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* The shiny white streak that sweeps across */
+        .animated-btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(
+                to right, 
+                rgba(255, 255, 255, 0) 0%, 
+                rgba(255, 255, 255, 0.3) 50%, 
+                rgba(255, 255, 255, 0) 100%
+            );
+            transform: skewX(-25deg);
+            animation: shine 2s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body style="font-family: sans-serif; background: #6F4E37; margin: 0; padding: 20px; display: flex; justify-content: center;">
+
+    <div style="background: #ffffff; border-radius: 20px; max-width: 360px; width: 100%; padding: 25px 20px; text-align: center; border-top: 6px solid #6F4E37; box-sizing: border-box; box-shadow: 0 10px 25px rgba(0,0,0,0.15);">
+        
+        <!-- Header -->
+        <h1 style="color: #6F4E37; margin: 0 0 4px 0; font-size: 26px; font-weight: bold; letter-spacing: 0.5px;">STARWAY</h1>
+        <div style="color: #A3846F; font-size: 11px; letter-spacing: 1px; font-weight: bold; margin-bottom: 15px;">TRUST DRIVES GROWTH.</div>
+        
+        <hr style="border: 0; border-top: 1px solid #E6DCD3; margin-bottom: 20px;">
+
+        <!-- Instruction Message -->
+        <div style="color: #333333; font-size: 14px; line-height: 1.5; margin: 20px 0;">
+            നിങ്ങളുടെ ലോണിൻ്റെ അടവ് ഓൺലൈനായി പൂർത്തിയാക്കാൻ താഴെയുള്ള ബട്ടൺ ക്ലിക്ക് ചെയ്യുക.
+        </div>
+
+        <!-- Payment Button with Glitter Animation -->
+        <a href="upi://pay?pa=pradeeshfed@ybl&pn=Starway" class="animated-btn" style="display: block; background: #6F4E37; color: #ffffff; text-decoration: none; padding: 14px; border-radius: 12px; font-weight: bold; font-size: 15px; margin-bottom: 20px; box-shadow: 0 4px 12px rgba(111, 78, 55, 0.3);">
+            Pay via UPI <span style="font-size: 12px; font-weight: normal;"><br>(GPay / PhonePe / Paytm)</span>
+        </a>
+
+        <!-- QR Box -->
+        <div style="background: #FAF6F2; border: 1px dashed #D1C3B7; border-radius: 12px; padding: 15px;">
+            <div style="color: #666666; font-size: 11px; margin-bottom: 5px;">UPI ആപ്പിൽ നേരിട്ട് നൽകാൻ</div>
+            <div style="font-size: 16px; color: #6F4E37; font-weight: bold; margin: 5px 0 10px 0;">pradeeshfed@ybl</div>
+
+</div>
+            
+            <!-- Live QR Code from GitHub -->
+            <img src="https://raw.githubusercontent.com/signup4pp/starway_assets/main/IMG_20260709_230225.png" alt="QR Code" style="width: 140px; height: 140px; display: block; margin: 0 auto; object-fit: contain;">
+       
+
+        <!-- Footer -->
+        <div style="color: #999999; font-size: 11px; margin-top: 20px; line-height: 1.4;">
+            <p style="margin: 0 0 10px 0;">മൊബൈൽ ഫോണുകളിൽ മാത്രമേ UPI ബട്ടൺ നേരിട്ട് പ്രവർത്തിക്കുകയുള്ളൂ.</p>
+            © Starway. All Rights Reserved.
+     
+  </div>      
+    </div>
+
+</body>
+</html>
+    
